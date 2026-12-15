@@ -45,3 +45,14 @@ The verification pipeline operates across two complementary layers:
                                             │                                   │
                                             ▼                                   ▼
                                  🟠 / 🔴 COUNTERFEIT ALERT          🚨 UNLICENSED / TAMPERED
+```
+---
+
+## 🚀 Future Scale-Up: Cross-Border Vehicle Import Trust Platform
+
+Building on the verification and anomaly-detection foundation from this NAFDAC anti-counterfeit system, I am scaling the core trust architecture to cross-border vehicle imports (e.g., Korea to Nigeria) via an Android client application (`Gemini_Generated_Image_qzgapiqzgapiqzga.png`):
+
+* **AI/ML Intelligence:** Smart buyer–seller matching, landed-cost estimation, and price/listing anomaly detection.
+* **Blockchain Milestone Registry:** Tamper-proof logging across pre-export inspection, shipping, and customs clearance checkpoints.
+* **Zero-Knowledge Proofs (ZKP):** Verifying compliance and buyer/inspection proofs without exposing sensitive personal or commercial data.
+
