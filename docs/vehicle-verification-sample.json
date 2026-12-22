@@ -1,0 +1,25 @@
+{
+  "case_id": "VEH-2026-NG-00418",
+  "vin": "KMHXX00XXXX000001",
+  "route": {
+    "origin_country": "KR",
+    "destination_country": "NG"
+  },
+  "trust_verdict": {
+    "status": "REVIEW",
+    "risk_score": 0.42,
+    "reason_codes": [
+      "FREIGHT_ESTIMATE_ABOVE_MEDIAN",
+      "EXPORT_CERT_PENDING_ATTESTATION"
+    ]
+  },
+  "milestone": {
+    "current_state": "INSPECTION_LOCKED",
+    "commitment_hash": "0x9f4c8b12d7a40e21b",
+    "zk_proof_status": "SIMULATED_VALID",
+    "private_fields_redacted": [
+      "buyer_national_id",
+      "exporter_margin_usd"
+    ]
+  }
+}
