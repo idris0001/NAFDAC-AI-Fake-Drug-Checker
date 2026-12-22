@@ -50,9 +50,13 @@ The verification pipeline operates across two complementary layers:
 
 ## 🚀 Future Scale-Up: Cross-Border Vehicle Import Trust Platform
 
-Building on the verification and anomaly-detection foundation from this NAFDAC anti-counterfeit system, I am scaling the core trust architecture to cross-border vehicle imports (e.g., Korea to Nigeria) via an Android client application (`Gemini_Generated_Image_qzgapiqzgapiqzga.png`):
+Building on the verification and anomaly-detection foundation from this NAFDAC anti-counterfeit system, I am scaling the core trust architecture to cross-border vehicle imports (e.g., Korea to Nigeria) via an Android client application:
 
-* **AI/ML Intelligence:** Smart buyer–seller matching, landed-cost estimation, and price/listing anomaly detection.
-* **Blockchain Milestone Registry:** Tamper-proof logging across pre-export inspection, shipping, and customs clearance checkpoints.
-* **Zero-Knowledge Proofs (ZKP):** Verifying compliance and buyer/inspection proofs without exposing sensitive personal or commercial data.
+- **AI/ML Intelligence:** Smart buyer–seller matching, landed-cost estimation, and price/listing anomaly detection (`VERIFIED`, `REVIEW`, `HIGH_RISK`).
+- **Blockchain Milestone Registry:** Tamper-proof logging across `LISTED_VERIFIED` -> `INSPECTION_LOCKED` -> `IN_TRANSIT` -> `PORT_CLEARED` -> `DELIVERED`.
+- **Zero-Knowledge Proofs (ZKP):** Verifying compliance and buyer/inspection proofs without exposing sensitive personal or commercial data.
 
+### Artifacts & Prototype Status
+- Architecture Diagram: `Gemini_Generated_Image_qzgapiqzgapiqzga.png`
+- Sample Verification Payload: `docs/vehicle-verification-sample.json`
+- Status: Architecture and schema documented; ZKP and ledger proofs are simulated for prototype validation.
